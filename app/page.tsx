@@ -12,6 +12,7 @@ import { Menu, X, Mail, ExternalLink, Sparkles, Moon, Star } from "lucide-react"
 ------------------------------------------------------------------- */
 const CAT_IMG = "/nekomata-cat.png";
 const PROFILE_IMG = "/nekomata-profile.jpg";
+const LOGO_IMG = "/nekoneko-logo-white.png";
 
 /* ---------- 共通装飾：薄い背景レイヤー ---------- */
 function ArcaneBackdrop() {
@@ -219,9 +220,15 @@ export default function NekomataGuide() {
               <MagicCircle className="absolute inset-0 spin-slow" strokeColor="#E8C97A" opacity={0.5} />
               <Moon size={15} className="text-[#9FE3C2] relative z-10" strokeWidth={1.5} />
             </span>
-           <span className="font-display text-base sm:text-lg tracking-wide text-[#F1ECDF] group-hover:text-[#5FD4D6] transition-colors">
-           ねこねこ<span className="text-[#5FD4D6]">錬金工房</span>
-            </span>
+           <div className="relative h-8 sm:h-10 w-48 sm:w-64">
+       <Image
+    src={LOGO_IMG}
+    alt="ねこねこ錬金工房"
+    fill
+    sizes="256px"
+    className="object-contain object-left"
+        />
+            </div>
           </button>
 
           <ul className="hidden md:flex items-center gap-8">
@@ -455,7 +462,8 @@ export default function NekomataGuide() {
                 desc: "茅ヶ崎発。あんぐらねこねこ音楽隊。ダークでポップなオリジナル楽曲を制作・配信しています。",
                 cta: "ニューロナを見る",
                 url: "https://neurona.jp/",
-                accent: "#F2A6C8",},
+                accent: "#F2A6C8",
+              },
               {
                 eyebrow: "アート",
                 title: "Instagram",
