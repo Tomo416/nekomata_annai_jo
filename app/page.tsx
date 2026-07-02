@@ -455,7 +455,7 @@ export default function NekomataGuide() {
                 desc: "茅ヶ崎発。あんぐらねこねこ音楽隊。ダークでポップなオリジナル楽曲を制作・配信しています。",
                 cta: "ニューロナを見る",
                 url: "https://neurona.jp/",
-                accent: "#F2A6C8",
+                accent: "#F2A6C8",},
               {
                 eyebrow: "アート",
                 title: "Instagram",
