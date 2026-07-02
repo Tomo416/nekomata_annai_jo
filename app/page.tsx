@@ -583,7 +583,15 @@ export default function NekomataGuide() {
               <Image src={CAT_IMG} alt="ねこねこ錬金工房" fill sizes="40px" className="object-contain" />
             </div>
           </div>
-          <p className="font-display text-lg text-[#F1ECDF] tracking-wide mb-1">ねこねこ錬金工房</p>
+          <div className="relative h-8 w-48 mb-1">
+  <Image
+    src={LOGO_IMG}
+    alt="ねこねこ錬金工房"
+    fill
+    sizes="192px"
+    className="object-contain"
+  />
+</div>
           <p className="font-serif italic text-[#9FE3C2]/80 text-sm mb-1">猫と魔法のある暮らし</p>
           <p className="text-[#EDE7F6]/40 text-xs mb-6">© Nekomata Tomo</p>
 
