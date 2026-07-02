@@ -439,7 +439,7 @@ export default function NekomataGuide() {
         <div className="relative z-10 max-w-6xl mx-auto">
           <ChapterHeading glyph="chapter two" title="活動紹介" sub="Activities" />
 
-          <div className="grid md:grid-cols-3 gap-6 sm:gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {[
               {
                 eyebrow: "ヒーリングサロン",
@@ -450,20 +450,27 @@ export default function NekomataGuide() {
                 accent: "#5FD4D6",
               },
               {
-                eyebrow: "音楽活動",
+                eyebrow: "バンド",
                 title: "ニューロナ",
                 desc: "茅ヶ崎発。あんぐらねこねこ音楽隊。ダークでポップなオリジナル楽曲を制作・配信しています。",
                 cta: "ニューロナを見る",
                 url: "https://neurona.jp/",
                 accent: "#F2A6C8",
-              },
               {
-                eyebrow: "アート活動",
+                eyebrow: "アート",
                 title: "Instagram",
-                desc: "イラスト、創作活動、猫たちとの暮らし。日常の中にある小さな魔法を発信しています。",
+                desc: "イラスト、絵画、ハンドメイド雑貨制作。猫をテーマにした創作物。”,
                 cta: "作品を見る",
                 url: "https://www.instagram.com/pop_nyart/",
                 accent: "#E8C97A",
+              },
+              {
+                eyebrow: "ソロプロジェクト",
+                title: "SoundCloud",
+                desc: "セルフプロデュース・セルフレコーディングによるデモ楽曲集。ダークでポップな世界観の楽曲をお届けしています。",
+                cta: "楽曲を聴く",
+                url: "https://soundcloud.com/luna_ria/albums",
+                accent: "#9FE3C2",
               },
             ].map((card) => (
               <div
